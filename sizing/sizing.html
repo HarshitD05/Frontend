@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Sizing</title>
+    <link rel="icon"
+        href="https://tse1.mm.bing.net/th/id/OIP.A2ZLz4hWC4NtVeJVS5am3QHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        type="image/-x icon">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .red {
+            box-sizing: border-box;
+            border: 2px solid blue;
+            width: 90vw;
+            height: 20vh;
+            background-color: antiquewhite;
+            margin: auto;
+            text-align: center;
+        }
+
+        h2 {
+            box-sizing: border-box;
+            border: 2px solid blue;
+            width: 90vw;
+            min-height: 500px;
+            background-color: antiquewhite;
+            margin: auto;
+            text-align: center;
+        }
+        html{
+            font-size: 10px;
+        }
+
+        .container {
+            font-size: 18px;
+        }
+
+        .container > div > p {
+            border: 2px solid red;
+            font-size: 2rem;
+            width: 50%;
+        }
+        .container > div{
+            border: 2px solid green;
+            width: 50%;
+        }
+        .name{
+            background-color: aqua;
+            color: rgb(255, 145, 0);
+            width: 90vw;
+            border: 2px solid black;
+            margin: auto;
+            height: 34px;
+            font-size: 30px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="red">Heyy There how aew you</h1>
+    <br>
+    <h2 class="container">
+        <div>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto aliquam delectus sint
+            voluptatum dignissimos
+            deleniti repellendus, dolore aperiam veritatis odio enim sit esse laudantium a cumque laborum ipsum nihil
+            quaerat voluptas tempora? Doloremque, amet!
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia, necessitatibus reprehenderit deleniti illum commodi omnis delectus culpa ea, consectetur ab aliquam non incidunt suscipit, mollitia sapiente.
+            </p>
+        </div>
+    </h2><br>
+    <div class="name">
+        Heyy how are you .
+    </div>
+</body>
+
+</html>

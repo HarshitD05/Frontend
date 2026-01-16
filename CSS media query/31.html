@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS media query</title>
+    <style>
+        body{
+            background-color: rgb(255, 189, 189);
+        }
+        @media only screen and (max-width:455px){
+            body{
+                background-color: aqua;
+            }
+            .box{
+                flex-direction: column;
+            }
+        }
+        .box{
+            display: flex;
+        }
+        .box1{
+            border: 2px solid black;
+            height: 344px;
+            width: 344px;
+            margin: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="box1"></div>
+        <div class="box1"></div>   
+        <div class="box1"></div>   
+        <div class="box1"></div>           
+    </div>
+</body>
+</html>

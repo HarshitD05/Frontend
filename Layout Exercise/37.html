@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        body {
+            background-color: rgb(255, 234, 234);
+        }
+
+        ul li {
+            list-style: none;
+            padding-left: 50px;
+            padding-top: 20px;
+            padding-bottom: 0px;        }
+
+        ul {
+            display: flex;
+            padding: 5px 0px;
+        }
+
+        nav {
+            background-color: rgb(158, 202, 214);
+            color: rgb(255, 255, 255);
+            position: sticky;
+            top: 0px;
+            padding: 0px;
+            margin-right: 0px;
+            z-index: 1000;
+            border:2px solid rgb(158, 202, 214);
+        }
+
+        li.hover {
+            background-color: aqua;
+        }
+
+        li:nth-last-child(1) {
+            padding-left: 1159px;
+        }
+
+        .box1 {
+            background-color: rgb(116, 141, 174);
+            height: 811px;
+            width: 641px;
+            margin-left: -43px;
+            padding: 40px;
+            font-size: 40px;
+            color: aliceblue;
+            clear: both;
+            border-radius: 50px;
+        }
+
+        .box2 {
+            background-color: rgb(245, 203, 203);
+            color: rgb(201, 0, 0);
+            height: 811px;
+            width: 641px;
+            margin-left: 20px;
+            padding: 40px;
+            font-size: 40px;
+            border-radius: 50px;
+
+        }
+
+        .content {
+            display: flex;
+            margin-left: 67px;
+        }
+
+        .more p {
+            padding: 100px;
+            font-size: 50px;
+            background-color: rgb(152, 191, 205);
+            margin: 20px;
+            border-radius: 100px;
+            color: rgb(255, 255, 255);
+        }
+
+        .box1 img {
+            float: botoom;
+            width: 600px;
+            height: 300px;
+        }
+        .box2 img {
+            float: botoom;
+            width: 600px;
+            height: 300px;
+        }
+        h1{
+            text-align: center;
+            font-size: 100px;
+            color: brown;
+        }
+        .last{
+            background-color:rgb(116, 141, 174) ;
+            color: aliceblue;
+            padding: 20px;
+            text-align: center;
+            font-size: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="fix">
+    <header>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+                <li><img src="https://images.seeklogo.com/logo-png/16/1/porsche-logo-png_seeklogo-168544.png" alt=""
+                        height="50"></li>
+            </ul>
+        </nav>
+    </header><br>
+    <h1>WAY TO SUCCESS...</h1><br>
+    <div class="content">
+        <div class="box1">Motivation is the inner spark that pushes us to take action and move forward in life. It is
+            the force that drives us to wake up every morning with a sense of purpose and determination. Without
+            motivation, even the most talented individuals struggle to achieve their goals, but with motivation,
+            ordinary people can do extraordinary things.
+            <br><br>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg6J6AsUJU01mzUP-ew1kb__B99z5ZrPnKLg&s"
+                alt="">
+        </div>
+        <div class="box2">
+            <p>
+                Success is something that every person dreams of, but very few are willing to pay the price for it. It is not just about reaching a destination—it is about the journey, the struggles, the sacrifices, and the lessons learned along the way. True success is built on the foundation of discipline, dedication, and determination.
+                <br><br><br>
+                <img src="https://2552316.fs1.hubspotusercontent-na1.net/hubfs/2552316/The%20Four%20D%E2%80%99s%20of%20Success%20-%20sucess.png" alt="">
+            </p>
+        </div>
+    </div>
+    <div class="more">
+        <p>
+            Discipline is the difference between being driven by temporary emotions and being guided by long-term
+            vision. It demands sacrifice in the present but rewards you with strength, respect, and achievements that
+            last far longer than momentary comfort ever could.
+        </p>
+    </div>
+    <footer>
+        <div class="last">
+            Thank you so much for visiting !!
+        </div>
+    </footer>
+    </div>
+
+</body>
+
+</html>

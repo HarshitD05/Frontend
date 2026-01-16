@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="descriptiom" content="This the page which contains information of Harshit">
+    <title>Harsht dubey</title>
+    <style>
+        body{
+            background-color: rgb(189, 237, 207);
+            color: blue;
+        }
+        h1{
+            color: rgb(255, 0, 0);
+        }
+        form{
+            background-color: rgb(166, 241, 248);
+            padding: 20px;
+            margin: 20px;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <h1>Form</h1>
+    <form action="/submit" method="post">
+        <label for="username">username : </label>
+        <input type="text" id="username" name="username" placeholder="Enter name" required autofocus>
+        <br><br>
+        <label for="gender">Gender : </label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">female</label><br><br>
+
+        <input type="checkbox" name="subscribe" id="subscribe">
+        <label for="subscribe">subscribe</label><br><br>
+        <textarea name="comment" rows="4" cols="40"placeholder="Enter comment here....."></textarea><br><br>
+        <label for="fruits">Choose any fruit which you want :</label>
+        <select name="fruits" >
+            <option value="Apple">Apple</option>
+            <option value="banana">Banana</option>
+            <option value="Guvava">Guvava</option>
+        </select><br><br>
+        <input type="submit" value="submit">
+        
+    </form>
+</body>
+
+</html>

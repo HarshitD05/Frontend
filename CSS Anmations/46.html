@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: aquamarine;
+            border: 2px solid black;
+            height: 50px;
+            width: 50px;
+            /* animation-name: Harshit;
+            animation-duration: 3s;
+            animation-iteration-count:infinite;
+            animation-timing-function:3s; */
+            /*animation-play-state: paused;*/
+            animation: Harshit 8s ease-in-out 1 forwards,
+                        Harshit2 3s ease-in-out 1 backwards;
+        }
+        .parent{
+            background-color: red;
+            border: 2px solid blue;
+            height: 500px;
+            width: 1000px;    
+        }
+        @keyframes Harshit {
+            from{
+                background-color: blue;
+            }
+            to{
+                background-color: yellow;
+                transform: translatex(1000px);
+            }     
+        }
+        @keyframes Harshit2 {
+            0%{
+                transform: rotate(30deg);
+            }
+            20%{
+                transform: rotate(50deg);
+            }
+            40%{
+                transform: rotate(90deg);
+            }
+            60%{
+                transform: rotate(110deg);
+            }
+            80%{
+                transform: rotate(150deg);
+            }
+            100%{
+                transform: rotate(310deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="box">
+
+        </div>
+    </div>
+</body>
+</html>
